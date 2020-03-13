@@ -1,5 +1,5 @@
 # 1. Writing from scratch
 
-# 2. An awn note in Chinese
+# 2. A note written in Chinese
 
-# 3. An awn note in English
+# 3. A note written in English
