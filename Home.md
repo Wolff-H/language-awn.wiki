@@ -34,7 +34,8 @@ The awn language is a note language created by myself, for making notes.
 - [x] faded text (inline)
 - [ ] faded text (paragraph)
 - [x] highlighted text (inline)
-- [x] highlighted text (paragraph)
+- [ ] highlighted text (paragraph)
+- [ ] clear line
 - [x] mark: mapping
 - [ ] mark: mapping-config
 ## 4. Package-support Functions
