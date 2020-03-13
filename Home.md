@@ -23,8 +23,26 @@ The awn language is a note language created by myself, for making notes.
     - [x] composed region
     - [x] note region
 - [x] meta
+- [ ] mapping
+    - [ ] concrete
+    - [x] abstract
+    - [x] mapping-config
 ## 3. Regular Syntax
 - [x] chapter, section
-- [x] 
-- [x] 
+- [x] topic
+- [x] property
+- [x] faded text (inline)
+- [ ] faded text (paragraph)
+- [x] highlighted text (inline)
+- [x] highlighted text (paragraph)
+- [x] mark: mapping
+- [ ] mark: mapping-config
 ## 4. Package-support Functions
+- [x] class scope
+- [x] syntax highlight
+- [x] css effects
+- [ ] mapping
+    - [ ] locate
+    - [ ] insert
+    - [ ] ruled-render
+- [ ] meta
