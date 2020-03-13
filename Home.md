@@ -47,3 +47,4 @@ The awn language is a language created by myself for making notes.
     - [ ] insert
     - [ ] ruled-render
 - [ ] meta
+- [ ] export to html
