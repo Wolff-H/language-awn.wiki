@@ -1,7 +1,7 @@
 Welcome to the language-awn wiki!
 
 # Intro
-The awn language is a note language created by myself, for making notes.
+The awn language is a language created by myself for making notes.
 
 # Plan
 ## 1. Philosophy
