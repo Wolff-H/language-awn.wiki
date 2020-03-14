@@ -1,5 +1,5 @@
 # 1. Writing from scratch
-[[videos/a-writing-demo.mkv]]
+[a writing demo](videos/a-writing-demo.mkv)
 # 2. A note written in Chinese
 ## 1. Files Tree-view
 [[images/files-tree-view.png]]
