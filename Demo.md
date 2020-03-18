@@ -10,3 +10,5 @@ the indent guide is hide for better reading experience
 [[images/note-ex-chinese-no-indent-guide.png]]
 
 # 3. A note written in English
+the indent guide is hide for better reading experience
+[[images/note-ex-english-no-indent-guide.png]]
