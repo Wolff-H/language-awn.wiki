@@ -3,6 +3,9 @@ Welcome to the language-awn wiki!
 # Intro
 The awn language is a language created by myself for making notes.
 
+# Demo
+Click [here](Demo) to go to the demo page
+
 # Plan
 ## 1. Philosophy
 - [x] language objective
