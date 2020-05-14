@@ -1,8 +1,8 @@
 Welcome to the language-awn wiki!
 
 # Intro
-The awn language is a language created by myself for making notes.  
-The package is written in javascript for Atom editor. It's an editor plugin implementation of *Outline Note Taking* method with *scoped reference* functions.
+#### The awn language is a language for making notes.  
+#### The package is written in javascript for Atom editor. It's an editor plugin implementation of *Outline Note Taking* method with *scoped reference* functions.
 
 # Demo
 Click [here](Demo) to go to the demo page
